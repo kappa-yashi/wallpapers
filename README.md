@@ -12,9 +12,44 @@ Every collection ships as **one zip** with all wallpapers in three resolutions:
 
 ## Download
 
-**[→ Latest collection](https://github.com/kappa-yashi/wallpapers/releases/latest)** (about 70 MB)
+**[→ Latest collection](https://github.com/kappa-yashi/wallpapers/releases/latest)** (about 76 MB)
 
 Older collections live on the [Releases](https://github.com/kappa-yashi/wallpapers/releases) page, one release per drop.
+
+## Collection 2026-12 · ink & colour
+
+Seven scenes, each drawn twice: once in black ink, once in full colour. Fourteen wallpapers, 16:9, each in 4K, 2K and HD.
+
+<table>
+  <tr>
+    <td width="50%"><img src="previews/vortex-ink.webp" alt="vortex, ink: a grinning goblin falls through a spiral of clocks, letters and teacups"><br><sub><b>vortex-ink</b></sub></td>
+    <td width="50%"><img src="previews/vortex-colour.webp" alt="vortex, colour: a grinning goblin falls through a spiral of clocks, letters and teacups"><br><sub><b>vortex-colour</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="previews/labyrinth-ink.webp" alt="labyrinth, ink: a cracked mirror blazes at the heart of a stone maze"><br><sub><b>labyrinth-ink</b></sub></td>
+    <td width="50%"><img src="previews/labyrinth-colour.webp" alt="labyrinth, colour: a cracked mirror blazes at the heart of a stone maze"><br><sub><b>labyrinth-colour</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="previews/hourglass-ink.webp" alt="hourglass, ink: a shattering hourglass pours light onto a broken chessboard, a hand moves the last piece"><br><sub><b>hourglass-ink</b></sub></td>
+    <td width="50%"><img src="previews/hourglass-colour.webp" alt="hourglass, colour: a shattering hourglass pours light onto a broken chessboard, a hand moves the last piece"><br><sub><b>hourglass-colour</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="previews/monolith-ink.webp" alt="monolith, ink: a lone figure kneels before a glowing server monolith"><br><sub><b>monolith-ink</b></sub></td>
+    <td width="50%"><img src="previews/monolith-colour.webp" alt="monolith, colour: a lone figure kneels before a glowing server monolith"><br><sub><b>monolith-colour</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="previews/archive-ink.webp" alt="archive, ink: rusting filing drawers spill burning sigils, a legal contract and an ink pen"><br><sub><b>archive-ink</b></sub></td>
+    <td width="50%"><img src="previews/archive-colour.webp" alt="archive, colour: rusting filing drawers spill burning sigils, a legal contract and an ink pen"><br><sub><b>archive-colour</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="previews/beacon-ink.webp" alt="beacon, ink: a radio tower sends rings into the night over a frozen waste"><br><sub><b>beacon-ink</b></sub></td>
+    <td width="50%"><img src="previews/beacon-colour.webp" alt="beacon, colour: a radio tower sends rings into the night over a frozen waste"><br><sub><b>beacon-colour</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="previews/endgame-ink.webp" alt="endgame, ink: Death and a robot play chess on a floating rock while starships fight a tentacled planet"><br><sub><b>endgame-ink</b></sub></td>
+    <td width="50%"><img src="previews/endgame-colour.webp" alt="endgame, colour: Death and a robot play chess on a floating rock while starships fight a tentacled planet"><br><sub><b>endgame-colour</b></sub></td>
+  </tr>
+</table>
 
 ## Collection 2026-11 · ink visions
 
@@ -64,4 +99,4 @@ Five wallpapers, 16:9, each in 4K, 2K and HD.
 
 ---
 
-[kappayashi.page](https://www.kappayashi.page) · [lab: 2026-11](https://www.kappayashi.page/lab/wallpapers-2026-11/) · [lab: 2026-10](https://www.kappayashi.page/lab/wallpapers/)
+[kappayashi.page](https://www.kappayashi.page) · [lab: 2026-12](https://www.kappayashi.page/lab/wallpapers-2026-12/) · [lab: 2026-11](https://www.kappayashi.page/lab/wallpapers-2026-11/) · [lab: 2026-10](https://www.kappayashi.page/lab/wallpapers/)
